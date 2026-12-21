@@ -92,6 +92,10 @@ This builds and starts **stime**, **ZuiLow**, and **PPT**. After startup you'll 
 | ZuiLow | http://localhost:11180 |
 | PPT | http://localhost:11182 |
 
+Data Source will support:
+ [Equibles](https://equibles.com): stock market data API
+ [yfinance](https://github.com/ranaroussi/yfinance): yfinance yahoo
+
 
 ### Run each subproject independently
 
